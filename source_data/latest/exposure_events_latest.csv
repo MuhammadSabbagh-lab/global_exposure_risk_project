@@ -1,6 +1,6 @@
 quote_id,policy_id,event_date,generated_timestamp_utc,account_name,country,iso_code,region,city,latitude,longitude,asset_type,peril,hazard_score,insured_value_usd,pricing_variant,quoted_premium_usd,expected_loss_usd,bound_flag
-QTE-0154-8061,POL-0154-8061,2026-11-29,2026-11-29T15:57:30.701461+00:00,Sydney Global Assets Ltd,Australia,AUS,Oceania,Sydney,-33.8688,151.2093,Energy Site,Earthquake,2,23500000,A,211500.0,188000.0,1
-QTE-0154-8062,,2026-11-29,2026-11-29T15:57:30.701461+00:00,London Global Assets Ltd,United Kingdom,GBR,Europe,London,51.5072,-0.1276,Office,Wildfire,2,46500000,B,397575.0,372000.0,0
-QTE-0154-8063,POL-0154-8063,2026-11-29,2026-11-29T15:57:30.701461+00:00,São Paulo Global Assets Ltd,Brazil,BRA,South America,São Paulo,-23.5558,-46.6396,Factory,Wildfire,2,37500000,B,320625.0,300000.0,1
-QTE-0154-8064,,2026-11-29,2026-11-29T15:57:30.701461+00:00,Houston Global Assets Ltd,United States,USA,North America,Houston,29.7604,-95.3698,Retail Site,Flood,4,41000000,A,492000.0,656000.0,0
-QTE-0154-8065,,2026-11-29,2026-11-29T15:57:30.701461+00:00,Tokyo Global Assets Ltd,Japan,JPN,Asia,Tokyo,35.6762,139.6503,Factory,Flood,3,24000000,B,239400.0,288000.0,0
+QTE-0155-8066,POL-0155-8066,2026-11-30,2026-11-30T19:52:38.952383+00:00,London Global Assets Ltd,United Kingdom,GBR,Europe,London,51.5072,-0.1276,Office,Wildfire,2,8000000,A,72000.0,64000.0,1
+QTE-0155-8067,,2026-11-30,2026-11-30T19:52:38.952383+00:00,Mexico City Global Assets Ltd,Mexico,MEX,North America,Mexico City,19.4326,-99.1332,Warehouse,Flood,1,49500000,A,371250.0,198000.0,0
+QTE-0155-8068,POL-0155-8068,2026-11-30,2026-11-30T19:52:38.952383+00:00,Paris Global Assets Ltd,France,FRA,Europe,Paris,48.8566,2.3522,Retail Site,Cyclone,1,24500000,A,183750.0,98000.0,1
+QTE-0155-8069,POL-0155-8069,2026-11-30,2026-11-30T19:52:38.952383+00:00,London Global Assets Ltd,United Kingdom,GBR,Europe,London,51.5072,-0.1276,Warehouse,Flood,3,33500000,A,351750.0,402000.0,1
+QTE-0155-8070,POL-0155-8070,2026-11-30,2026-11-30T19:52:38.952383+00:00,São Paulo Global Assets Ltd,Brazil,BRA,South America,São Paulo,-23.5558,-46.6396,Warehouse,Flood,3,30500000,B,304237.5,366000.0,1
