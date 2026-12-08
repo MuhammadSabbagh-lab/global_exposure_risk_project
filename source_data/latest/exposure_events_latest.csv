@@ -1,6 +1,6 @@
 quote_id,policy_id,event_date,generated_timestamp_utc,account_name,country,iso_code,region,city,latitude,longitude,asset_type,peril,hazard_score,insured_value_usd,pricing_variant,quoted_premium_usd,expected_loss_usd,bound_flag
-QTE-0161-8096,,2026-12-07,2026-12-07T20:25:41.967129+00:00,Tokyo Global Assets Ltd,Japan,JPN,Asia,Tokyo,35.6762,139.6503,Office,Earthquake,5,31000000,B,397575.0,620000.0,0
-QTE-0161-8097,POL-0161-8097,2026-12-07,2026-12-07T20:25:41.967129+00:00,Tokyo Global Assets Ltd,Japan,JPN,Asia,Tokyo,35.6762,139.6503,Factory,Earthquake,5,6500000,A,87750.0,130000.0,1
-QTE-0161-8098,,2026-12-07,2026-12-07T20:25:41.967129+00:00,Cairo Global Assets Ltd,Egypt,EGY,Africa,Cairo,30.0444,31.2357,Office,Earthquake,3,45000000,B,448875.0,540000.0,0
-QTE-0161-8099,,2026-12-07,2026-12-07T20:25:41.967129+00:00,Cairo Global Assets Ltd,Egypt,EGY,Africa,Cairo,30.0444,31.2357,Retail Site,Flood,3,20000000,B,199500.0,240000.0,0
-QTE-0161-8100,POL-0161-8100,2026-12-07,2026-12-07T20:25:41.967129+00:00,Tokyo Global Assets Ltd,Japan,JPN,Asia,Tokyo,35.6762,139.6503,Energy Site,Flood,3,18500000,B,184537.5,222000.0,1
+QTE-0162-8101,POL-0162-8101,2026-12-08,2026-12-08T19:14:21.674445+00:00,Mumbai Global Assets Ltd,India,IND,Asia,Mumbai,19.076,72.8777,Warehouse,Wildfire,2,19000000,A,171000.0,152000.0,1
+QTE-0162-8102,,2026-12-08,2026-12-08T19:14:21.674445+00:00,London Global Assets Ltd,United Kingdom,GBR,Europe,London,51.5072,-0.1276,Factory,Wildfire,2,39500000,B,337725.0,316000.0,0
+QTE-0162-8103,POL-0162-8103,2026-12-08,2026-12-08T19:14:21.674445+00:00,Tokyo Global Assets Ltd,Japan,JPN,Asia,Tokyo,35.6762,139.6503,Factory,Wildfire,1,46500000,B,331312.5,186000.0,1
+QTE-0162-8104,,2026-12-08,2026-12-08T19:14:21.674445+00:00,Tokyo Global Assets Ltd,Japan,JPN,Asia,Tokyo,35.6762,139.6503,Retail Site,Wildfire,2,41000000,A,369000.0,328000.0,0
+QTE-0162-8105,POL-0162-8105,2026-12-08,2026-12-08T19:14:21.674445+00:00,Tokyo Global Assets Ltd,Japan,JPN,Asia,Tokyo,35.6762,139.6503,Factory,Wildfire,1,27500000,A,206250.0,110000.0,1
