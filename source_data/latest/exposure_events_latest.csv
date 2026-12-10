@@ -1,6 +1,6 @@
 quote_id,policy_id,event_date,generated_timestamp_utc,account_name,country,iso_code,region,city,latitude,longitude,asset_type,peril,hazard_score,insured_value_usd,pricing_variant,quoted_premium_usd,expected_loss_usd,bound_flag
-QTE-0163-8106,POL-0163-8106,2026-12-09,2026-12-09T21:56:24.887607+00:00,Mexico City Global Assets Ltd,Mexico,MEX,North America,Mexico City,19.4326,-99.1332,Retail Site,Wildfire,1,25500000,A,191250.0,102000.0,1
-QTE-0163-8107,,2026-12-09,2026-12-09T21:56:24.887607+00:00,London Global Assets Ltd,United Kingdom,GBR,Europe,London,51.5072,-0.1276,Warehouse,Earthquake,1,35500000,A,266250.0,142000.0,0
-QTE-0163-8108,,2026-12-09,2026-12-09T21:56:24.887607+00:00,Mexico City Global Assets Ltd,Mexico,MEX,North America,Mexico City,19.4326,-99.1332,Warehouse,Wildfire,2,24000000,B,205200.0,192000.0,0
-QTE-0163-8109,POL-0163-8109,2026-12-09,2026-12-09T21:56:24.887607+00:00,Paris Global Assets Ltd,France,FRA,Europe,Paris,48.8566,2.3522,Warehouse,Drought,2,34500000,A,310500.0,276000.0,1
-QTE-0163-8110,,2026-12-09,2026-12-09T21:56:24.887607+00:00,Paris Global Assets Ltd,France,FRA,Europe,Paris,48.8566,2.3522,Office,Wildfire,3,17500000,A,183750.0,210000.0,0
+QTE-0164-8111,POL-0164-8111,2026-12-10,2026-12-10T23:41:45.325330+00:00,Mumbai Global Assets Ltd,India,IND,Asia,Mumbai,19.076,72.8777,Office,Cyclone,4,12500000,B,142500.0,200000.0,1
+QTE-0164-8112,,2026-12-10,2026-12-10T23:41:45.325330+00:00,São Paulo Global Assets Ltd,Brazil,BRA,South America,São Paulo,-23.5558,-46.6396,Office,Drought,2,15000000,A,135000.0,120000.0,0
+QTE-0164-8113,,2026-12-10,2026-12-10T23:41:45.325330+00:00,Tokyo Global Assets Ltd,Japan,JPN,Asia,Tokyo,35.6762,139.6503,Office,Cyclone,2,47000000,B,401850.0,376000.0,0
+QTE-0164-8114,,2026-12-10,2026-12-10T23:41:45.325330+00:00,São Paulo Global Assets Ltd,Brazil,BRA,South America,São Paulo,-23.5558,-46.6396,Warehouse,Wildfire,2,28500000,A,256500.0,228000.0,0
+QTE-0164-8115,POL-0164-8115,2026-12-10,2026-12-10T23:41:45.325330+00:00,Cairo Global Assets Ltd,Egypt,EGY,Africa,Cairo,30.0444,31.2357,Energy Site,Cyclone,2,39000000,A,351000.0,312000.0,1
