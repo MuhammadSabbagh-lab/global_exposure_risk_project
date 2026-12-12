@@ -1,6 +1,6 @@
 quote_id,policy_id,event_date,generated_timestamp_utc,account_name,country,iso_code,region,city,latitude,longitude,asset_type,peril,hazard_score,insured_value_usd,pricing_variant,quoted_premium_usd,expected_loss_usd,bound_flag
-QTE-0165-8116,POL-0165-8116,2026-12-12,2026-12-12T00:03:56.269048+00:00,Cape Town Global Assets Ltd,South Africa,ZAF,Africa,Cape Town,-33.9249,18.4241,Warehouse,Cyclone,3,12500000,B,124687.5,150000.0,1
-QTE-0165-8117,,2026-12-12,2026-12-12T00:03:56.269048+00:00,Houston Global Assets Ltd,United States,USA,North America,Houston,29.7604,-95.3698,Office,Cyclone,4,18000000,B,205200.0,288000.0,0
-QTE-0165-8118,POL-0165-8118,2026-12-12,2026-12-12T00:03:56.269048+00:00,Mexico City Global Assets Ltd,Mexico,MEX,North America,Mexico City,19.4326,-99.1332,Office,Earthquake,5,21000000,A,283500.0,420000.0,1
-QTE-0165-8119,,2026-12-12,2026-12-12T00:03:56.269048+00:00,Mumbai Global Assets Ltd,India,IND,Asia,Mumbai,19.076,72.8777,Retail Site,Cyclone,4,47500000,B,541500.0,760000.0,0
-QTE-0165-8120,POL-0165-8120,2026-12-12,2026-12-12T00:03:56.269048+00:00,Mexico City Global Assets Ltd,Mexico,MEX,North America,Mexico City,19.4326,-99.1332,Retail Site,Cyclone,2,39000000,A,351000.0,312000.0,1
+QTE-0166-8121,POL-0166-8121,2026-12-12,2026-12-12T22:52:12.327917+00:00,Cairo Global Assets Ltd,Egypt,EGY,Africa,Cairo,30.0444,31.2357,Factory,Drought,4,17500000,B,199500.0,280000.0,1
+QTE-0166-8122,,2026-12-12,2026-12-12T22:52:12.327917+00:00,Sydney Global Assets Ltd,Australia,AUS,Oceania,Sydney,-33.8688,151.2093,Factory,Earthquake,1,23000000,B,163875.0,92000.0,0
+QTE-0166-8123,,2026-12-12,2026-12-12T22:52:12.327917+00:00,London Global Assets Ltd,United Kingdom,GBR,Europe,London,51.5072,-0.1276,Retail Site,Flood,3,21500000,B,214462.5,258000.0,0
+QTE-0166-8124,,2026-12-12,2026-12-12T22:52:12.327917+00:00,London Global Assets Ltd,United Kingdom,GBR,Europe,London,51.5072,-0.1276,Office,Drought,2,26000000,A,234000.0,208000.0,0
+QTE-0166-8125,POL-0166-8125,2026-12-12,2026-12-12T22:52:12.327917+00:00,Sydney Global Assets Ltd,Australia,AUS,Oceania,Sydney,-33.8688,151.2093,Office,Cyclone,1,15000000,B,106875.0,60000.0,1
