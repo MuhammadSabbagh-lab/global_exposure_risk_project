@@ -1,6 +1,6 @@
 quote_id,policy_id,event_date,generated_timestamp_utc,account_name,country,iso_code,region,city,latitude,longitude,asset_type,peril,hazard_score,insured_value_usd,pricing_variant,quoted_premium_usd,expected_loss_usd,bound_flag
-QTE-0168-8131,POL-0168-8131,2026-12-15,2026-12-15T03:03:32.315129+00:00,Tokyo Global Assets Ltd,Japan,JPN,Asia,Tokyo,35.6762,139.6503,Warehouse,Wildfire,2,22500000,A,202500.0,180000.0,1
-QTE-0168-8132,,2026-12-15,2026-12-15T03:03:32.315129+00:00,London Global Assets Ltd,United Kingdom,GBR,Europe,London,51.5072,-0.1276,Energy Site,Cyclone,1,47500000,A,356250.0,190000.0,0
-QTE-0168-8133,,2026-12-15,2026-12-15T03:03:32.315129+00:00,Cape Town Global Assets Ltd,South Africa,ZAF,Africa,Cape Town,-33.9249,18.4241,Office,Earthquake,3,18000000,B,179550.0,216000.0,0
-QTE-0168-8134,,2026-12-15,2026-12-15T03:03:32.315129+00:00,Sydney Global Assets Ltd,Australia,AUS,Oceania,Sydney,-33.8688,151.2093,Office,Drought,4,34000000,A,408000.0,544000.0,0
-QTE-0168-8135,POL-0168-8135,2026-12-15,2026-12-15T03:03:32.315129+00:00,Houston Global Assets Ltd,United States,USA,North America,Houston,29.7604,-95.3698,Retail Site,Wildfire,3,11000000,B,109725.0,132000.0,1
+QTE-0169-8136,,2026-12-16,2026-12-16T02:44:28.513481+00:00,Cape Town Global Assets Ltd,South Africa,ZAF,Africa,Cape Town,-33.9249,18.4241,Office,Drought,5,25500000,A,344250.0,510000.0,0
+QTE-0169-8137,,2026-12-16,2026-12-16T02:44:28.513481+00:00,Sydney Global Assets Ltd,Australia,AUS,Oceania,Sydney,-33.8688,151.2093,Retail Site,Earthquake,2,31500000,B,269325.0,252000.0,0
+QTE-0169-8138,,2026-12-16,2026-12-16T02:44:28.513481+00:00,Sydney Global Assets Ltd,Australia,AUS,Oceania,Sydney,-33.8688,151.2093,Energy Site,Drought,4,10000000,B,114000.0,160000.0,0
+QTE-0169-8139,,2026-12-16,2026-12-16T02:44:28.513481+00:00,Houston Global Assets Ltd,United States,USA,North America,Houston,29.7604,-95.3698,Retail Site,Earthquake,1,13000000,A,97500.0,52000.0,0
+QTE-0169-8140,,2026-12-16,2026-12-16T02:44:28.513481+00:00,Mumbai Global Assets Ltd,India,IND,Asia,Mumbai,19.076,72.8777,Office,Cyclone,4,11000000,B,125400.0,176000.0,0
