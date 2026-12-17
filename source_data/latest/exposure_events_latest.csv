@@ -1,6 +1,6 @@
 quote_id,policy_id,event_date,generated_timestamp_utc,account_name,country,iso_code,region,city,latitude,longitude,asset_type,peril,hazard_score,insured_value_usd,pricing_variant,quoted_premium_usd,expected_loss_usd,bound_flag
-QTE-0170-8141,POL-0170-8141,2026-12-16,2026-12-16T17:43:31.501387+00:00,Mexico City Global Assets Ltd,Mexico,MEX,North America,Mexico City,19.4326,-99.1332,Warehouse,Cyclone,2,15000000,A,135000.0,120000.0,1
-QTE-0170-8142,,2026-12-16,2026-12-16T17:43:31.501387+00:00,Sydney Global Assets Ltd,Australia,AUS,Oceania,Sydney,-33.8688,151.2093,Retail Site,Flood,3,16000000,B,159600.0,192000.0,0
-QTE-0170-8143,,2026-12-16,2026-12-16T17:43:31.501387+00:00,Mumbai Global Assets Ltd,India,IND,Asia,Mumbai,19.076,72.8777,Factory,Drought,2,12500000,A,112500.0,100000.0,0
-QTE-0170-8144,,2026-12-16,2026-12-16T17:43:31.501387+00:00,Mexico City Global Assets Ltd,Mexico,MEX,North America,Mexico City,19.4326,-99.1332,Factory,Earthquake,5,6000000,B,76950.0,120000.0,0
-QTE-0170-8145,POL-0170-8145,2026-12-16,2026-12-16T17:43:31.501387+00:00,Cape Town Global Assets Ltd,South Africa,ZAF,Africa,Cape Town,-33.9249,18.4241,Energy Site,Earthquake,2,15500000,A,139500.0,124000.0,1
+QTE-0171-8146,POL-0171-8146,2026-12-17,2026-12-17T13:55:43.875580+00:00,Sydney Global Assets Ltd,Australia,AUS,Oceania,Sydney,-33.8688,151.2093,Energy Site,Earthquake,2,14000000,B,119700.0,112000.0,1
+QTE-0171-8147,POL-0171-8147,2026-12-17,2026-12-17T13:55:43.875580+00:00,Houston Global Assets Ltd,United States,USA,North America,Houston,29.7604,-95.3698,Factory,Earthquake,2,49500000,B,423225.0,396000.0,1
+QTE-0171-8148,POL-0171-8148,2026-12-17,2026-12-17T13:55:43.875580+00:00,Cape Town Global Assets Ltd,South Africa,ZAF,Africa,Cape Town,-33.9249,18.4241,Factory,Drought,5,47500000,B,609187.5,950000.0,1
+QTE-0171-8149,POL-0171-8149,2026-12-17,2026-12-17T13:55:43.875580+00:00,Cape Town Global Assets Ltd,South Africa,ZAF,Africa,Cape Town,-33.9249,18.4241,Energy Site,Wildfire,2,22000000,A,198000.0,176000.0,1
+QTE-0171-8150,,2026-12-17,2026-12-17T13:55:43.875580+00:00,Mexico City Global Assets Ltd,Mexico,MEX,North America,Mexico City,19.4326,-99.1332,Warehouse,Drought,2,44000000,A,396000.0,352000.0,0
