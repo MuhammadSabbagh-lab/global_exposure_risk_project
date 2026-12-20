@@ -1,6 +1,6 @@
 quote_id,policy_id,event_date,generated_timestamp_utc,account_name,country,iso_code,region,city,latitude,longitude,asset_type,peril,hazard_score,insured_value_usd,pricing_variant,quoted_premium_usd,expected_loss_usd,bound_flag
-QTE-0173-8156,,2026-12-19,2026-12-19T12:53:45.866623+00:00,Paris Global Assets Ltd,France,FRA,Europe,Paris,48.8566,2.3522,Energy Site,Wildfire,1,5000000,A,37500.0,20000.0,0
-QTE-0173-8157,POL-0173-8157,2026-12-19,2026-12-19T12:53:45.866623+00:00,Paris Global Assets Ltd,France,FRA,Europe,Paris,48.8566,2.3522,Factory,Earthquake,3,43500000,B,433912.5,522000.0,1
-QTE-0173-8158,,2026-12-19,2026-12-19T12:53:45.866623+00:00,Mumbai Global Assets Ltd,India,IND,Asia,Mumbai,19.076,72.8777,Factory,Flood,5,9500000,B,121837.5,190000.0,0
-QTE-0173-8159,,2026-12-19,2026-12-19T12:53:45.866623+00:00,São Paulo Global Assets Ltd,Brazil,BRA,South America,São Paulo,-23.5558,-46.6396,Office,Cyclone,1,46500000,A,348750.0,186000.0,0
-QTE-0173-8160,POL-0173-8160,2026-12-19,2026-12-19T12:53:45.866623+00:00,São Paulo Global Assets Ltd,Brazil,BRA,South America,São Paulo,-23.5558,-46.6396,Factory,Drought,1,17500000,A,131250.0,70000.0,1
+QTE-0174-8161,POL-0174-8161,2026-12-20,2026-12-20T12:59:22.473475+00:00,Paris Global Assets Ltd,France,FRA,Europe,Paris,48.8566,2.3522,Warehouse,Flood,2,5500000,B,47025.0,44000.0,1
+QTE-0174-8162,POL-0174-8162,2026-12-20,2026-12-20T12:59:22.473475+00:00,Mexico City Global Assets Ltd,Mexico,MEX,North America,Mexico City,19.4326,-99.1332,Factory,Cyclone,2,45000000,A,405000.0,360000.0,1
+QTE-0174-8163,POL-0174-8163,2026-12-20,2026-12-20T12:59:22.473475+00:00,Sydney Global Assets Ltd,Australia,AUS,Oceania,Sydney,-33.8688,151.2093,Retail Site,Earthquake,3,19500000,B,194512.5,234000.0,1
+QTE-0174-8164,,2026-12-20,2026-12-20T12:59:22.473475+00:00,Cape Town Global Assets Ltd,South Africa,ZAF,Africa,Cape Town,-33.9249,18.4241,Retail Site,Drought,5,32500000,A,438750.0,650000.0,0
+QTE-0174-8165,,2026-12-20,2026-12-20T12:59:22.473475+00:00,Cairo Global Assets Ltd,Egypt,EGY,Africa,Cairo,30.0444,31.2357,Energy Site,Drought,4,33500000,B,381900.0,536000.0,0
