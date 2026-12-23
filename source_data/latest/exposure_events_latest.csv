@@ -1,6 +1,6 @@
 quote_id,policy_id,event_date,generated_timestamp_utc,account_name,country,iso_code,region,city,latitude,longitude,asset_type,peril,hazard_score,insured_value_usd,pricing_variant,quoted_premium_usd,expected_loss_usd,bound_flag
-QTE-0176-8171,POL-0176-8171,2026-12-22,2026-12-22T14:44:43.621047+00:00,Sydney Global Assets Ltd,Australia,AUS,Oceania,Sydney,-33.8688,151.2093,Office,Wildfire,5,39000000,A,526500.0,780000.0,1
-QTE-0176-8172,,2026-12-22,2026-12-22T14:44:43.621047+00:00,Cape Town Global Assets Ltd,South Africa,ZAF,Africa,Cape Town,-33.9249,18.4241,Retail Site,Wildfire,2,18500000,B,158175.0,148000.0,0
-QTE-0176-8173,POL-0176-8173,2026-12-22,2026-12-22T14:44:43.621047+00:00,São Paulo Global Assets Ltd,Brazil,BRA,South America,São Paulo,-23.5558,-46.6396,Energy Site,Wildfire,2,45500000,A,409500.0,364000.0,1
-QTE-0176-8174,POL-0176-8174,2026-12-22,2026-12-22T14:44:43.621047+00:00,Mumbai Global Assets Ltd,India,IND,Asia,Mumbai,19.076,72.8777,Office,Drought,1,35000000,A,262500.0,140000.0,1
-QTE-0176-8175,,2026-12-22,2026-12-22T14:44:43.621047+00:00,London Global Assets Ltd,United Kingdom,GBR,Europe,London,51.5072,-0.1276,Energy Site,Flood,3,18000000,B,179550.0,216000.0,0
+QTE-0177-8176,,2026-12-23,2026-12-23T14:34:23.855924+00:00,Mumbai Global Assets Ltd,India,IND,Asia,Mumbai,19.076,72.8777,Factory,Drought,3,11000000,B,109725.0,132000.0,0
+QTE-0177-8177,POL-0177-8177,2026-12-23,2026-12-23T14:34:23.855924+00:00,Cape Town Global Assets Ltd,South Africa,ZAF,Africa,Cape Town,-33.9249,18.4241,Office,Cyclone,2,11500000,A,103500.0,92000.0,1
+QTE-0177-8178,POL-0177-8178,2026-12-23,2026-12-23T14:34:23.855924+00:00,São Paulo Global Assets Ltd,Brazil,BRA,South America,São Paulo,-23.5558,-46.6396,Office,Wildfire,2,38000000,B,324900.0,304000.0,1
+QTE-0177-8179,POL-0177-8179,2026-12-23,2026-12-23T14:34:23.855924+00:00,London Global Assets Ltd,United Kingdom,GBR,Europe,London,51.5072,-0.1276,Warehouse,Earthquake,1,29500000,A,221250.0,118000.0,1
+QTE-0177-8180,,2026-12-23,2026-12-23T14:34:23.855924+00:00,Paris Global Assets Ltd,France,FRA,Europe,Paris,48.8566,2.3522,Energy Site,Earthquake,2,40500000,A,364500.0,324000.0,0
