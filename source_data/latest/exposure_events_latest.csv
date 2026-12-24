@@ -1,6 +1,6 @@
 quote_id,policy_id,event_date,generated_timestamp_utc,account_name,country,iso_code,region,city,latitude,longitude,asset_type,peril,hazard_score,insured_value_usd,pricing_variant,quoted_premium_usd,expected_loss_usd,bound_flag
-QTE-0177-8176,,2026-12-23,2026-12-23T14:34:23.855924+00:00,Mumbai Global Assets Ltd,India,IND,Asia,Mumbai,19.076,72.8777,Factory,Drought,3,11000000,B,109725.0,132000.0,0
-QTE-0177-8177,POL-0177-8177,2026-12-23,2026-12-23T14:34:23.855924+00:00,Cape Town Global Assets Ltd,South Africa,ZAF,Africa,Cape Town,-33.9249,18.4241,Office,Cyclone,2,11500000,A,103500.0,92000.0,1
-QTE-0177-8178,POL-0177-8178,2026-12-23,2026-12-23T14:34:23.855924+00:00,São Paulo Global Assets Ltd,Brazil,BRA,South America,São Paulo,-23.5558,-46.6396,Office,Wildfire,2,38000000,B,324900.0,304000.0,1
-QTE-0177-8179,POL-0177-8179,2026-12-23,2026-12-23T14:34:23.855924+00:00,London Global Assets Ltd,United Kingdom,GBR,Europe,London,51.5072,-0.1276,Warehouse,Earthquake,1,29500000,A,221250.0,118000.0,1
-QTE-0177-8180,,2026-12-23,2026-12-23T14:34:23.855924+00:00,Paris Global Assets Ltd,France,FRA,Europe,Paris,48.8566,2.3522,Energy Site,Earthquake,2,40500000,A,364500.0,324000.0,0
+QTE-0178-8181,POL-0178-8181,2026-12-24,2026-12-24T14:34:20.805200+00:00,Mexico City Global Assets Ltd,Mexico,MEX,North America,Mexico City,19.4326,-99.1332,Warehouse,Wildfire,1,17500000,B,124687.5,70000.0,1
+QTE-0178-8182,,2026-12-24,2026-12-24T14:34:20.805200+00:00,Houston Global Assets Ltd,United States,USA,North America,Houston,29.7604,-95.3698,Factory,Earthquake,2,48500000,A,436500.0,388000.0,0
+QTE-0178-8183,POL-0178-8183,2026-12-24,2026-12-24T14:34:20.805200+00:00,Cairo Global Assets Ltd,Egypt,EGY,Africa,Cairo,30.0444,31.2357,Energy Site,Drought,4,25000000,B,285000.0,400000.0,1
+QTE-0178-8184,POL-0178-8184,2026-12-24,2026-12-24T14:34:20.805200+00:00,Sydney Global Assets Ltd,Australia,AUS,Oceania,Sydney,-33.8688,151.2093,Office,Flood,2,18500000,A,166500.0,148000.0,1
+QTE-0178-8185,POL-0178-8185,2026-12-24,2026-12-24T14:34:20.805200+00:00,Cape Town Global Assets Ltd,South Africa,ZAF,Africa,Cape Town,-33.9249,18.4241,Energy Site,Cyclone,2,28000000,A,252000.0,224000.0,1
