@@ -1,6 +1,6 @@
 quote_id,policy_id,event_date,generated_timestamp_utc,account_name,country,iso_code,region,city,latitude,longitude,asset_type,peril,hazard_score,insured_value_usd,pricing_variant,quoted_premium_usd,expected_loss_usd,bound_flag
-QTE-0178-8181,POL-0178-8181,2026-12-24,2026-12-24T14:34:20.805200+00:00,Mexico City Global Assets Ltd,Mexico,MEX,North America,Mexico City,19.4326,-99.1332,Warehouse,Wildfire,1,17500000,B,124687.5,70000.0,1
-QTE-0178-8182,,2026-12-24,2026-12-24T14:34:20.805200+00:00,Houston Global Assets Ltd,United States,USA,North America,Houston,29.7604,-95.3698,Factory,Earthquake,2,48500000,A,436500.0,388000.0,0
-QTE-0178-8183,POL-0178-8183,2026-12-24,2026-12-24T14:34:20.805200+00:00,Cairo Global Assets Ltd,Egypt,EGY,Africa,Cairo,30.0444,31.2357,Energy Site,Drought,4,25000000,B,285000.0,400000.0,1
-QTE-0178-8184,POL-0178-8184,2026-12-24,2026-12-24T14:34:20.805200+00:00,Sydney Global Assets Ltd,Australia,AUS,Oceania,Sydney,-33.8688,151.2093,Office,Flood,2,18500000,A,166500.0,148000.0,1
-QTE-0178-8185,POL-0178-8185,2026-12-24,2026-12-24T14:34:20.805200+00:00,Cape Town Global Assets Ltd,South Africa,ZAF,Africa,Cape Town,-33.9249,18.4241,Energy Site,Cyclone,2,28000000,A,252000.0,224000.0,1
+QTE-0179-8186,POL-0179-8186,2026-12-25,2026-12-25T14:27:47.012307+00:00,São Paulo Global Assets Ltd,Brazil,BRA,South America,São Paulo,-23.5558,-46.6396,Office,Wildfire,3,40500000,B,403987.5,486000.0,1
+QTE-0179-8187,,2026-12-25,2026-12-25T14:27:47.012307+00:00,Cape Town Global Assets Ltd,South Africa,ZAF,Africa,Cape Town,-33.9249,18.4241,Factory,Wildfire,2,42500000,A,382500.0,340000.0,0
+QTE-0179-8188,,2026-12-25,2026-12-25T14:27:47.012307+00:00,Mexico City Global Assets Ltd,Mexico,MEX,North America,Mexico City,19.4326,-99.1332,Warehouse,Flood,3,22500000,B,224437.5,270000.0,0
+QTE-0179-8189,,2026-12-25,2026-12-25T14:27:47.012307+00:00,Cape Town Global Assets Ltd,South Africa,ZAF,Africa,Cape Town,-33.9249,18.4241,Retail Site,Flood,3,12000000,A,126000.0,144000.0,0
+QTE-0179-8190,POL-0179-8190,2026-12-25,2026-12-25T14:27:47.012307+00:00,Mexico City Global Assets Ltd,Mexico,MEX,North America,Mexico City,19.4326,-99.1332,Office,Cyclone,1,42000000,B,299250.0,168000.0,1
