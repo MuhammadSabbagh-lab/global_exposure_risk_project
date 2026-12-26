@@ -1,6 +1,6 @@
 quote_id,policy_id,event_date,generated_timestamp_utc,account_name,country,iso_code,region,city,latitude,longitude,asset_type,peril,hazard_score,insured_value_usd,pricing_variant,quoted_premium_usd,expected_loss_usd,bound_flag
-QTE-0179-8186,POL-0179-8186,2026-12-25,2026-12-25T14:27:47.012307+00:00,São Paulo Global Assets Ltd,Brazil,BRA,South America,São Paulo,-23.5558,-46.6396,Office,Wildfire,3,40500000,B,403987.5,486000.0,1
-QTE-0179-8187,,2026-12-25,2026-12-25T14:27:47.012307+00:00,Cape Town Global Assets Ltd,South Africa,ZAF,Africa,Cape Town,-33.9249,18.4241,Factory,Wildfire,2,42500000,A,382500.0,340000.0,0
-QTE-0179-8188,,2026-12-25,2026-12-25T14:27:47.012307+00:00,Mexico City Global Assets Ltd,Mexico,MEX,North America,Mexico City,19.4326,-99.1332,Warehouse,Flood,3,22500000,B,224437.5,270000.0,0
-QTE-0179-8189,,2026-12-25,2026-12-25T14:27:47.012307+00:00,Cape Town Global Assets Ltd,South Africa,ZAF,Africa,Cape Town,-33.9249,18.4241,Retail Site,Flood,3,12000000,A,126000.0,144000.0,0
-QTE-0179-8190,POL-0179-8190,2026-12-25,2026-12-25T14:27:47.012307+00:00,Mexico City Global Assets Ltd,Mexico,MEX,North America,Mexico City,19.4326,-99.1332,Office,Cyclone,1,42000000,B,299250.0,168000.0,1
+QTE-0180-8191,POL-0180-8191,2026-12-26,2026-12-26T13:55:08.169973+00:00,Sydney Global Assets Ltd,Australia,AUS,Oceania,Sydney,-33.8688,151.2093,Warehouse,Cyclone,3,12500000,B,124687.5,150000.0,1
+QTE-0180-8192,POL-0180-8192,2026-12-26,2026-12-26T13:55:08.169973+00:00,Paris Global Assets Ltd,France,FRA,Europe,Paris,48.8566,2.3522,Factory,Flood,2,40500000,B,346275.0,324000.0,1
+QTE-0180-8193,,2026-12-26,2026-12-26T13:55:08.169973+00:00,Mexico City Global Assets Ltd,Mexico,MEX,North America,Mexico City,19.4326,-99.1332,Retail Site,Cyclone,1,12000000,A,90000.0,48000.0,0
+QTE-0180-8194,POL-0180-8194,2026-12-26,2026-12-26T13:55:08.169973+00:00,Cairo Global Assets Ltd,Egypt,EGY,Africa,Cairo,30.0444,31.2357,Office,Flood,3,12500000,B,124687.5,150000.0,1
+QTE-0180-8195,POL-0180-8195,2026-12-26,2026-12-26T13:55:08.169973+00:00,Mumbai Global Assets Ltd,India,IND,Asia,Mumbai,19.076,72.8777,Retail Site,Drought,1,6000000,A,45000.0,24000.0,1
