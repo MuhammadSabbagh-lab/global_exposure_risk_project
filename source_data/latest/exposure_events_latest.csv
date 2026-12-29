@@ -1,6 +1,6 @@
 quote_id,policy_id,event_date,generated_timestamp_utc,account_name,country,iso_code,region,city,latitude,longitude,asset_type,peril,hazard_score,insured_value_usd,pricing_variant,quoted_premium_usd,expected_loss_usd,bound_flag
-QTE-0182-8201,POL-0182-8201,2026-12-28,2026-12-28T17:26:11.653810+00:00,Mexico City Global Assets Ltd,Mexico,MEX,North America,Mexico City,19.4326,-99.1332,Factory,Drought,2,18500000,A,166500.0,148000.0,1
-QTE-0182-8202,POL-0182-8202,2026-12-28,2026-12-28T17:26:11.653810+00:00,Cape Town Global Assets Ltd,South Africa,ZAF,Africa,Cape Town,-33.9249,18.4241,Factory,Drought,5,16000000,B,205200.0,320000.0,1
-QTE-0182-8203,,2026-12-28,2026-12-28T17:26:11.653810+00:00,Mumbai Global Assets Ltd,India,IND,Asia,Mumbai,19.076,72.8777,Energy Site,Earthquake,3,16500000,B,164587.5,198000.0,0
-QTE-0182-8204,,2026-12-28,2026-12-28T17:26:11.653810+00:00,Sydney Global Assets Ltd,Australia,AUS,Oceania,Sydney,-33.8688,151.2093,Retail Site,Earthquake,2,23500000,B,200925.0,188000.0,0
-QTE-0182-8205,POL-0182-8205,2026-12-28,2026-12-28T17:26:11.653810+00:00,Paris Global Assets Ltd,France,FRA,Europe,Paris,48.8566,2.3522,Warehouse,Wildfire,2,15000000,B,128250.0,120000.0,1
+QTE-0183-8206,,2026-12-29,2026-12-29T15:33:23.698959+00:00,Houston Global Assets Ltd,United States,USA,North America,Houston,29.7604,-95.3698,Warehouse,Cyclone,4,43500000,B,495900.0,696000.0,0
+QTE-0183-8207,POL-0183-8207,2026-12-29,2026-12-29T15:33:23.698959+00:00,Cairo Global Assets Ltd,Egypt,EGY,Africa,Cairo,30.0444,31.2357,Office,Earthquake,2,27000000,A,243000.0,216000.0,1
+QTE-0183-8208,POL-0183-8208,2026-12-29,2026-12-29T15:33:23.698959+00:00,Cairo Global Assets Ltd,Egypt,EGY,Africa,Cairo,30.0444,31.2357,Retail Site,Wildfire,2,16000000,A,144000.0,128000.0,1
+QTE-0183-8209,POL-0183-8209,2026-12-29,2026-12-29T15:33:23.698959+00:00,São Paulo Global Assets Ltd,Brazil,BRA,South America,São Paulo,-23.5558,-46.6396,Office,Flood,3,13000000,A,136500.0,156000.0,1
+QTE-0183-8210,POL-0183-8210,2026-12-29,2026-12-29T15:33:23.698959+00:00,Mexico City Global Assets Ltd,Mexico,MEX,North America,Mexico City,19.4326,-99.1332,Energy Site,Wildfire,3,47000000,B,468825.0,564000.0,1
