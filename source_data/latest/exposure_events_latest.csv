@@ -1,6 +1,6 @@
 quote_id,policy_id,event_date,generated_timestamp_utc,account_name,country,iso_code,region,city,latitude,longitude,asset_type,peril,hazard_score,insured_value_usd,pricing_variant,quoted_premium_usd,expected_loss_usd,bound_flag
-QTE-0183-8206,,2026-12-29,2026-12-29T15:33:23.698959+00:00,Houston Global Assets Ltd,United States,USA,North America,Houston,29.7604,-95.3698,Warehouse,Cyclone,4,43500000,B,495900.0,696000.0,0
-QTE-0183-8207,POL-0183-8207,2026-12-29,2026-12-29T15:33:23.698959+00:00,Cairo Global Assets Ltd,Egypt,EGY,Africa,Cairo,30.0444,31.2357,Office,Earthquake,2,27000000,A,243000.0,216000.0,1
-QTE-0183-8208,POL-0183-8208,2026-12-29,2026-12-29T15:33:23.698959+00:00,Cairo Global Assets Ltd,Egypt,EGY,Africa,Cairo,30.0444,31.2357,Retail Site,Wildfire,2,16000000,A,144000.0,128000.0,1
-QTE-0183-8209,POL-0183-8209,2026-12-29,2026-12-29T15:33:23.698959+00:00,São Paulo Global Assets Ltd,Brazil,BRA,South America,São Paulo,-23.5558,-46.6396,Office,Flood,3,13000000,A,136500.0,156000.0,1
-QTE-0183-8210,POL-0183-8210,2026-12-29,2026-12-29T15:33:23.698959+00:00,Mexico City Global Assets Ltd,Mexico,MEX,North America,Mexico City,19.4326,-99.1332,Energy Site,Wildfire,3,47000000,B,468825.0,564000.0,1
+QTE-0184-8211,POL-0184-8211,2026-12-30,2026-12-30T14:50:09.356174+00:00,Tokyo Global Assets Ltd,Japan,JPN,Asia,Tokyo,35.6762,139.6503,Retail Site,Flood,3,42000000,A,441000.0,504000.0,1
+QTE-0184-8212,POL-0184-8212,2026-12-30,2026-12-30T14:50:09.356174+00:00,Tokyo Global Assets Ltd,Japan,JPN,Asia,Tokyo,35.6762,139.6503,Retail Site,Flood,3,40500000,A,425250.0,486000.0,1
+QTE-0184-8213,,2026-12-30,2026-12-30T14:50:09.356174+00:00,Houston Global Assets Ltd,United States,USA,North America,Houston,29.7604,-95.3698,Factory,Flood,4,40500000,A,486000.0,648000.0,0
+QTE-0184-8214,,2026-12-30,2026-12-30T14:50:09.356174+00:00,Houston Global Assets Ltd,United States,USA,North America,Houston,29.7604,-95.3698,Factory,Cyclone,4,25500000,A,306000.0,408000.0,0
+QTE-0184-8215,,2026-12-30,2026-12-30T14:50:09.356174+00:00,São Paulo Global Assets Ltd,Brazil,BRA,South America,São Paulo,-23.5558,-46.6396,Warehouse,Drought,1,34000000,A,255000.0,136000.0,0
